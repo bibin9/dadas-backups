@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "timestamp": "2026-12-13T02:39:13.710Z",
+  "timestamp": "2026-12-20T02:39:13.073Z",
   "counts": {
     "users": 1,
     "members": 101,
     "memberGroups": 1,
-    "events": 69,
-    "eventDues": 1177,
-    "payments": 1364,
+    "events": 71,
+    "eventDues": 1211,
+    "payments": 1387,
     "purchases": 7,
     "purchaseSplits": 141
   },
@@ -1634,6 +1634,26 @@
         "totalCost": 350,
         "notes": "",
         "createdAt": "2026-12-10T17:21:07.830Z"
+      },
+      {
+        "id": "cmxldxzuh000004jshjsr8rhg",
+        "name": "Football Match",
+        "type": "match",
+        "date": "2026-12-13T00:00:00.000Z",
+        "perHeadFee": 20,
+        "totalCost": 350,
+        "notes": "Surplus AED 50.00 to DADAS FC fund",
+        "createdAt": "2026-12-13T05:10:38.009Z"
+      },
+      {
+        "id": "cmxtu2mgs000004la3fs3zkdq",
+        "name": "Football Match",
+        "type": "match",
+        "date": "2026-12-19T00:00:00.000Z",
+        "perHeadFee": 20,
+        "totalCost": 350,
+        "notes": "",
+        "createdAt": "2026-12-19T03:04:17.212Z"
       }
     ],
     "eventDues": [
@@ -9873,6 +9893,244 @@
         "id": "cmxhtpvcg000c04jvk2gslwd9",
         "eventId": "cmxhtpv5i000004jvyx2dyn74",
         "memberId": "cmnu0z98b0002j8lusuqw31tl",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000104jsjp064vsy",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmvdc7849002y04l0kjsbxcdk",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000204jsfwjovkcq",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmw7cauyz000004lcno23jnzq",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000304js2bizuotv",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnu1lgqh000fj8luxwsft303",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000404jskcb81u52",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmxbl5qco000504l0un1b3um0",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000504jsktrjcmry",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnu0ypg30001j8lufje07lob",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000604js10qi1fmw",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnu1x6bx0014j8luged0grba",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000704jspqrz2w5l",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnu1ns4r000jj8lutsm817bz",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000804jsb5ky4zgt",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnu1v624000zj8lukqx31sre",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000904jsn2pum1n0",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmxbl5kuv000404l0wcp2jinc",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000a04jsf5nh6o8x",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmxbl5v9p000604l0tijv8oui",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000b04js4zab6dcn",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnulo3by000004l2bd5qy3b3",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000c04js4u5tmxv0",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnu29kfz0015j8lutmbeykvs",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000d04jsht4nkbzg",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmrecdado000y04l3vpmvqgrn",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000e04jshk63yjrp",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnu1vw4m0011j8luusi62dcy",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000f04js7tn4vq1w",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnu1uv1l000yj8lukg6e80fm",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000g04js4uu8faws",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnu0z98b0002j8lusuqw31tl",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000h04jsp5cww7bb",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnu1wa7n0012j8luegqs1hxz",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000i04jsghqy96sb",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmxbl62uq000704l078jg5b07",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000j04jsq4lpas8y",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmnuloh9x000104l23n019nme",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxldxzzq000k04js2s3dtaq0",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "memberId": "cmpj9ct66000104jp0d342dwo",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mml000104la7p3h2ku4",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu1lgqh000fj8luxwsft303",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mml000204laaqbdgp19",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu1ns4r000jj8lutsm817bz",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mml000304la345fdmqm",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnulo3by000004l2bd5qy3b3",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mml000404lade5ssogn",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmrecdado000y04l3vpmvqgrn",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mml000504laigr296h3",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu1qa4c000oj8lu9gfqb115",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mml000604lape2xooww",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu0z98b0002j8lusuqw31tl",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mmm000704laqjzbkis0",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu1uv1l000yj8lukg6e80fm",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mmm000804lawy351gkr",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu1v624000zj8lukqx31sre",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mmm000904la4jhgvlpr",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu1onkn000lj8lukmdinieu",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mmm000a04lax4v1qerp",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu1tanp000vj8luc0npjafx",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mmm000b04la5wexhp6r",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu29kfz0015j8lutmbeykvs",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mmm000c04la5htn4huz",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu1p222000mj8lu2o4e3hvb",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mmm000d04lan00jhka5",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu1qrhc000pj8luwng1qp6v",
+        "amount": 20,
+        "paid": false
+      },
+      {
+        "id": "cmxtu2mmm000e04lauwybfrkh",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "memberId": "cmnu1r8jk000qj8luon0nd2aq",
         "amount": 20,
         "paid": false
       }
@@ -27388,6 +27646,282 @@
         "eventId": "cmxhtpv5i000004jvyx2dyn74",
         "category": "dadas",
         "createdAt": "2026-12-12T16:26:58.861Z"
+      },
+      {
+        "id": "cmxldy0rw000l04jsnbb3g1mb",
+        "memberId": "cmw7cauyz000004lcno23jnzq",
+        "amount": 20,
+        "method": "cash",
+        "reference": "Football Match - 12/13/2026",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:10:39.212Z"
+      },
+      {
+        "id": "cmxldy0rw000m04js6xperd67",
+        "memberId": "cmnu1lgqh000fj8luxwsft303",
+        "amount": 20,
+        "method": "cash",
+        "reference": "Football Match - 12/13/2026",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:10:39.212Z"
+      },
+      {
+        "id": "cmxldy0rw000n04js2btq3mp2",
+        "memberId": "cmnu0ypg30001j8lufje07lob",
+        "amount": 20,
+        "method": "cash",
+        "reference": "Football Match - 12/13/2026",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:10:39.212Z"
+      },
+      {
+        "id": "cmxldy0rw000o04jszgd1pus0",
+        "memberId": "cmnu1ns4r000jj8lutsm817bz",
+        "amount": 0,
+        "method": "credit",
+        "reference": "Football Match - 12/13/2026",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:10:39.212Z"
+      },
+      {
+        "id": "cmxldy0rw000p04js3nhvkmtt",
+        "memberId": "cmxbl5kuv000404l0wcp2jinc",
+        "amount": 20,
+        "method": "bank_transfer",
+        "reference": "Football Match - 12/13/2026",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:10:39.212Z"
+      },
+      {
+        "id": "cmxldy0rw000q04jsozvzmn3a",
+        "memberId": "cmnu29kfz0015j8lutmbeykvs",
+        "amount": 20,
+        "method": "bank_transfer",
+        "reference": "Football Match - 12/13/2026",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:10:39.212Z"
+      },
+      {
+        "id": "cmxldy0rw000r04jsb943rfyt",
+        "memberId": "cmnu1vw4m0011j8luusi62dcy",
+        "amount": 20,
+        "method": "cash",
+        "reference": "Football Match - 12/13/2026",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:10:39.212Z"
+      },
+      {
+        "id": "cmxldy0rw000s04js49ndpbhq",
+        "memberId": "cmnu0z98b0002j8lusuqw31tl",
+        "amount": 0,
+        "method": "credit",
+        "reference": "Football Match - 12/13/2026",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:10:39.212Z"
+      },
+      {
+        "id": "cmxldy0rw000t04jszn1h7e2p",
+        "memberId": "cmpj9ct66000104jp0d342dwo",
+        "amount": 20,
+        "method": "cash",
+        "reference": "Football Match - 12/13/2026",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:10:39.212Z"
+      },
+      {
+        "id": "cmxle1gi0000u04jsl9ti3sv1",
+        "memberId": "cmnu1x6bx0014j8luged0grba",
+        "amount": 20,
+        "method": "bank_transfer",
+        "reference": "",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:13:19.560Z"
+      },
+      {
+        "id": "cmxle1jtg000v04jswxrzsngn",
+        "memberId": "cmnu1v624000zj8lukqx31sre",
+        "amount": 20,
+        "method": "bank_transfer",
+        "reference": "",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:13:23.860Z"
+      },
+      {
+        "id": "cmxle59ri000w04jsop3bomsj",
+        "memberId": "cmnulo3by000004l2bd5qy3b3",
+        "amount": 20,
+        "method": "bank_transfer",
+        "reference": "",
+        "notes": "",
+        "date": "2026-12-10T00:00:00.000Z",
+        "eventId": "cmxhtpv5i000004jvyx2dyn74",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:16:17.454Z"
+      },
+      {
+        "id": "cmxle5gct000x04jsznlzsz81",
+        "memberId": "cmnulo3by000004l2bd5qy3b3",
+        "amount": 20,
+        "method": "cash",
+        "reference": "",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": "cmxldxzuh000004jshjsr8rhg",
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:16:25.997Z"
+      },
+      {
+        "id": "cmxle6nn3000y04js8xlz7s2i",
+        "memberId": "cmnu1lvix000gj8luj6cqgz3k",
+        "amount": -40,
+        "method": "cash",
+        "reference": "Towards Nithin balance",
+        "notes": "",
+        "date": "2026-12-13T00:00:00.000Z",
+        "eventId": null,
+        "category": "dadas",
+        "createdAt": "2026-12-13T05:17:22.095Z"
+      },
+      {
+        "id": "cmxlip8kh000004jvev3ept93",
+        "memberId": "cmnu1qrhc000pj8luwng1qp6v",
+        "amount": 20,
+        "method": "bank_transfer",
+        "reference": "",
+        "notes": "",
+        "date": "2026-12-10T00:00:00.000Z",
+        "eventId": "cmxhtpv5i000004jvyx2dyn74",
+        "category": "dadas",
+        "createdAt": "2026-12-13T07:23:47.489Z"
+      },
+      {
+        "id": "cmxtu2nh5000f04la5d37zgsb",
+        "memberId": "cmnu1lgqh000fj8luxwsft303",
+        "amount": 20,
+        "method": "bank_transfer",
+        "reference": "Football Match - 12/19/2026",
+        "notes": "",
+        "date": "2026-12-19T00:00:00.000Z",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "category": "dadas",
+        "createdAt": "2026-12-19T03:04:18.521Z"
+      },
+      {
+        "id": "cmxtu2nh5000g04la6uev45kh",
+        "memberId": "cmnu1qa4c000oj8lu9gfqb115",
+        "amount": 0,
+        "method": "credit",
+        "reference": "Football Match - 12/19/2026",
+        "notes": "",
+        "date": "2026-12-19T00:00:00.000Z",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "category": "dadas",
+        "createdAt": "2026-12-19T03:04:18.521Z"
+      },
+      {
+        "id": "cmxtu2nh5000h04lacfho4tj6",
+        "memberId": "cmnu1v624000zj8lukqx31sre",
+        "amount": 20,
+        "method": "bank_transfer",
+        "reference": "Football Match - 12/19/2026",
+        "notes": "",
+        "date": "2026-12-19T00:00:00.000Z",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "category": "dadas",
+        "createdAt": "2026-12-19T03:04:18.521Z"
+      },
+      {
+        "id": "cmxtu2nh5000i04la6gqwm2k6",
+        "memberId": "cmnu1tanp000vj8luc0npjafx",
+        "amount": 20,
+        "method": "bank_transfer",
+        "reference": "Football Match - 12/19/2026",
+        "notes": "",
+        "date": "2026-12-19T00:00:00.000Z",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "category": "dadas",
+        "createdAt": "2026-12-19T03:04:18.521Z"
+      },
+      {
+        "id": "cmxtu2nh5000j04lazl2u46tw",
+        "memberId": "cmnu1p222000mj8lu2o4e3hvb",
+        "amount": 0,
+        "method": "credit",
+        "reference": "Football Match - 12/19/2026",
+        "notes": "",
+        "date": "2026-12-19T00:00:00.000Z",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "category": "dadas",
+        "createdAt": "2026-12-19T03:04:18.521Z"
+      },
+      {
+        "id": "cmxtu2nh5000k04lac8ediajo",
+        "memberId": "cmnu1r8jk000qj8luon0nd2aq",
+        "amount": 0,
+        "method": "credit",
+        "reference": "Football Match - 12/19/2026",
+        "notes": "",
+        "date": "2026-12-19T00:00:00.000Z",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "category": "dadas",
+        "createdAt": "2026-12-19T03:04:18.521Z"
+      },
+      {
+        "id": "cmxtu6blz000l04laocq7w0r9",
+        "memberId": "cmnu0z98b0002j8lusuqw31tl",
+        "amount": 40,
+        "method": "cash",
+        "reference": "Adjusted: +20.00 carry forward",
+        "notes": "",
+        "date": "2026-12-19T00:00:00.000Z",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "category": "dadas",
+        "createdAt": "2026-12-19T03:07:09.767Z"
+      },
+      {
+        "id": "cmxtu6gpj000m04lag2mablbf",
+        "memberId": "cmnu29kfz0015j8lutmbeykvs",
+        "amount": 20,
+        "method": "bank_transfer",
+        "reference": "",
+        "notes": "",
+        "date": "2026-12-19T00:00:00.000Z",
+        "eventId": "cmxtu2mgs000004la3fs3zkdq",
+        "category": "dadas",
+        "createdAt": "2026-12-19T03:07:16.375Z"
       }
     ],
     "eventTemplates": [
@@ -28302,61 +28836,6 @@
     ],
     "teamSheets": [
       {
-        "id": "cmvtq64xx000004jsmgmwlquq",
-        "name": "Match 29/10/2026",
-        "date": "2026-10-29T15:55:37.984Z",
-        "teamAName": "Blue",
-        "teamBName": "White",
-        "teamAIds": "[\"cmnu1vki70010j8lus16i5f9y\",\"cmnu0z98b0002j8lusuqw31tl\",\"cmnu0xuwv0000j8lurjzyuhox\",\"cmnu1k20b000dj8luy9mnlxsb\",\"cmnulo3by000004l2bd5qy3b3\",\"cmnu1qa4c000oj8lu9gfqb115\",\"cmnu1qrhc000pj8luwng1qp6v\",\"cmnu1mwn7000ij8lumxya3nux\"]",
-        "teamBIds": "[\"cmnu1ui19000xj8luiwqlgzmg\",\"cmnu1lgqh000fj8luxwsft303\",\"cmnu29kfz0015j8lutmbeykvs\",\"cmnu1ns4r000jj8lutsm817bz\",\"cmnu1rkgb000rj8luuk6qrj3n\",\"cmnu1x6bx0014j8luged0grba\",\"cmnu1r8jk000qj8luon0nd2aq\",\"cmut9tiv4000004kxeqk8s1if\"]",
-        "notes": "",
-        "createdAt": "2026-10-29T15:55:37.989Z"
-      },
-      {
-        "id": "cmvwmevkg000004jnjdird45o",
-        "name": "Match 31/10/2026",
-        "date": "2026-10-31T16:33:45.801Z",
-        "teamAName": "Red",
-        "teamBName": "Blue",
-        "teamAIds": "[\"cmnu1uv1l000yj8lukg6e80fm\",\"cmnu0z98b0002j8lusuqw31tl\",\"cmnu29kfz0015j8lutmbeykvs\",\"cmrecdado000y04l3vpmvqgrn\",\"cmua36f4u000504jme2prxjfw\",\"cmnu1x6bx0014j8luged0grba\",\"cmnu0ypg30001j8lufje07lob\",\"cmnu1onkn000lj8lukmdinieu\",\"cmnu1lgqh000fj8luxwsft303\",\"cmvnc2uz1001f04lbv0jhpwgc\",\"cmpt9xfnj001b04k3qnvaq1tk\"]",
-        "teamBIds": "[\"cmnu1rkgb000rj8luuk6qrj3n\",\"cmnu1p222000mj8lu2o4e3hvb\",\"cmnu0xuwv0000j8lurjzyuhox\",\"cmnu1ns4r000jj8lutsm817bz\",\"cmnu1vki70010j8lus16i5f9y\",\"cmnu1qa4c000oj8lu9gfqb115\",\"cmnu1ui19000xj8luiwqlgzmg\",\"cmnu1r8jk000qj8luon0nd2aq\",\"cmnu1phyj000nj8lunk52zmng\",\"cmut9tiv4000004kxeqk8s1if\",\"cmvdc7849002y04l0kjsbxcdk\"]",
-        "notes": "",
-        "createdAt": "2026-10-31T16:33:45.808Z"
-      },
-      {
-        "id": "cmvwmt0m2000004i9rnnekp15",
-        "name": "Match 31/10/2026",
-        "date": "2026-10-31T16:47:06.255Z",
-        "teamAName": "Red",
-        "teamBName": "Blue",
-        "teamAIds": "[\"cmnu1uv1l000yj8lukg6e80fm\",\"cmnu0z98b0002j8lusuqw31tl\",\"cmnu29kfz0015j8lutmbeykvs\",\"cmrecdado000y04l3vpmvqgrn\",\"cmua36f4u000504jme2prxjfw\",\"cmnu1x6bx0014j8luged0grba\",\"cmnu0ypg30001j8lufje07lob\",\"cmnu1onkn000lj8lukmdinieu\",\"cmnu1lgqh000fj8luxwsft303\",\"cmut9tiv4000004kxeqk8s1if\",\"cmpt9xfnj001b04k3qnvaq1tk\"]",
-        "teamBIds": "[\"cmnu1rkgb000rj8luuk6qrj3n\",\"cmnu1p222000mj8lu2o4e3hvb\",\"cmnu0xuwv0000j8lurjzyuhox\",\"cmnu1ns4r000jj8lutsm817bz\",\"cmnu1vki70010j8lus16i5f9y\",\"cmnu1qa4c000oj8lu9gfqb115\",\"cmnu1ui19000xj8luiwqlgzmg\",\"cmnu1r8jk000qj8luon0nd2aq\",\"cmnu1phyj000nj8lunk52zmng\",\"cmvnc2uz1001f04lbv0jhpwgc\",\"cmvdc7849002y04l0kjsbxcdk\"]",
-        "notes": "",
-        "createdAt": "2026-10-31T16:44:45.530Z"
-      },
-      {
-        "id": "cmw3pm18i000004jua7n7fxh3",
-        "name": "Match 05/11/2026",
-        "date": "2026-11-05T15:37:41.819Z",
-        "teamAName": "Black",
-        "teamBName": "White",
-        "teamAIds": "[\"cmnu1qa4c000oj8lu9gfqb115\",\"cmnu1p222000mj8lu2o4e3hvb\",\"cmnu1ns4r000jj8lutsm817bz\",\"cmnu1k20b000dj8luy9mnlxsb\",\"cmnulo3by000004l2bd5qy3b3\",\"cmnu1r8jk000qj8luon0nd2aq\",\"cmnu1onkn000lj8lukmdinieu\",\"cmnu1ui19000xj8luiwqlgzmg\",\"cmut9tiv4000004kxeqk8s1if\"]",
-        "teamBIds": "[\"cmnu1lgqh000fj8luxwsft303\",\"cmnu0z98b0002j8lusuqw31tl\",\"cmnu1mawy000hj8lu9lljq726\",\"cmnu1vki70010j8lus16i5f9y\",\"cmnu1phyj000nj8lunk52zmng\",\"cmnu29kfz0015j8lutmbeykvs\",\"cmnu1vw4m0011j8luusi62dcy\",\"cmnu1qrhc000pj8luwng1qp6v\",\"cmnu1mwn7000ij8lumxya3nux\"]",
-        "notes": "",
-        "createdAt": "2026-11-05T15:37:41.826Z"
-      },
-      {
-        "id": "cmw6nm66n000004l56mvhqcoc",
-        "name": "Match 07/11/2026",
-        "date": "2026-11-07T17:05:07.528Z",
-        "teamAName": "Green",
-        "teamBName": "Red",
-        "teamAIds": "[\"cmnu0z98b0002j8lusuqw31tl\",\"cmnu29kfz0015j8lutmbeykvs\",\"cmnu1rkgb000rj8luuk6qrj3n\",\"cmnu1qa4c000oj8lu9gfqb115\",\"cmnu1p222000mj8lu2o4e3hvb\",\"cms98n3b8000004l188tsvt4x\",\"cmnu1vw4m0011j8luusi62dcy\",\"cmnu0ypg30001j8lufje07lob\",\"cmut9tiv4000004kxeqk8s1if\",\"cmpj9ct66000104jp0d342dwo\"]",
-        "teamBIds": "[\"cmnu1r8jk000qj8luon0nd2aq\",\"cmnu1lgqh000fj8luxwsft303\",\"cmnu1ns4r000jj8lutsm817bz\",\"cmnu1lvix000gj8luj6cqgz3k\",\"cmnu1x6bx0014j8luged0grba\",\"cmnu1ui19000xj8luiwqlgzmg\",\"cmnu1onkn000lj8lukmdinieu\",\"cmua36f4u000504jme2prxjfw\",\"cmvnc2uz1001f04lbv0jhpwgc\",\"cmnu1mwn7000ij8lumxya3nux\"]",
-        "notes": "",
-        "createdAt": "2026-11-07T17:05:07.535Z"
-      },
-      {
         "id": "cmwdpwb1n000304jmcu9zsu8t",
         "name": "Match 12/11/2026",
         "date": "2026-11-12T15:43:22.858Z",
@@ -28630,6 +29109,61 @@
         "teamBIds": "[\"cmnu1v624000zj8lukqx31sre\",\"cmvdc7849002y04l0kjsbxcdk\",\"cmnu29kfz0015j8lutmbeykvs\",\"cmnu0ypg30001j8lufje07lob\",\"cmnulo3by000004l2bd5qy3b3\",\"cmxbl5v9p000604l0tijv8oui\",\"cmrecdado000y04l3vpmvqgrn\",\"cmxbl62uq000704l078jg5b07\",\"cmw7cauyz000004lcno23jnzq\",\"cmpj9ct66000104jp0d342dwo\",\"cmut9tiv4000004kxeqk8s1if\"]",
         "notes": "",
         "createdAt": "2026-12-12T17:19:50.717Z"
+      },
+      {
+        "id": "cmxroykox000004kxui3tft1v",
+        "name": "Match 17/12/2026",
+        "date": "2026-12-17T15:05:37.850Z",
+        "teamAName": "Red",
+        "teamBName": "Black",
+        "teamAIds": "[\"cmnu1uv1l000yj8lukg6e80fm\",\"cmnu0z98b0002j8lusuqw31tl\",\"cmut9tiv4000004kxeqk8s1if\",\"cmnu1onkn000lj8lukmdinieu\",\"cmnulo3by000004l2bd5qy3b3\",\"cmnu1qa4c000oj8lu9gfqb115\",\"cmnu1ns4r000jj8lutsm817bz\",\"cmnu1lgqh000fj8luxwsft303\",\"cmxkoaw1c000004jssmpximw6\"]",
+        "teamBIds": "[\"cmnu1tanp000vj8luc0npjafx\",\"cmnu29kfz0015j8lutmbeykvs\",\"cmnu1v624000zj8lukqx31sre\",\"cmnu1qrhc000pj8luwng1qp6v\",\"cmnu1p222000mj8lu2o4e3hvb\",\"cmrecdado000y04l3vpmvqgrn\",\"cmnu1r8jk000qj8luon0nd2aq\"]",
+        "notes": "",
+        "createdAt": "2026-12-17T15:05:37.857Z"
+      },
+      {
+        "id": "cmxrp2zwz000104kxppf7u8gb",
+        "name": "Match 17/12/2026",
+        "date": "2026-12-17T15:09:04.211Z",
+        "teamAName": "Red",
+        "teamBName": "Black",
+        "teamAIds": "[\"cmnu1uv1l000yj8lukg6e80fm\",\"cmnu0z98b0002j8lusuqw31tl\",\"cmut9tiv4000004kxeqk8s1if\",\"cmrecdado000y04l3vpmvqgrn\",\"cmnulo3by000004l2bd5qy3b3\",\"cmnu1qa4c000oj8lu9gfqb115\",\"cmnu1ns4r000jj8lutsm817bz\",\"cmnu1lgqh000fj8luxwsft303\",\"cmxkoaw1c000004jssmpximw6\"]",
+        "teamBIds": "[\"cmnu1tanp000vj8luc0npjafx\",\"cmnu29kfz0015j8lutmbeykvs\",\"cmnu1v624000zj8lukqx31sre\",\"cmnu1qrhc000pj8luwng1qp6v\",\"cmnu1p222000mj8lu2o4e3hvb\",\"cmnu1onkn000lj8lukmdinieu\",\"cmnu1r8jk000qj8luon0nd2aq\"]",
+        "notes": "",
+        "createdAt": "2026-12-17T15:09:04.211Z"
+      },
+      {
+        "id": "cmxupapzj000004lcykd6789l",
+        "name": "Match 19/12/2026",
+        "date": "2026-12-19T17:38:23.111Z",
+        "teamAName": "Green",
+        "teamBName": "Red",
+        "teamAIds": "[\"cmnu1phyj000nj8lunk52zmng\",\"cmnu1ns4r000jj8lutsm817bz\",\"cmnu1uv1l000yj8lukg6e80fm\",\"cmut9tiv4000004kxeqk8s1if\",\"cmxbl62uq000704l078jg5b07\",\"cmnu0ypg30001j8lufje07lob\",\"cmnu1vw4m0011j8luusi62dcy\",\"cmrf54a6c000004l7yx0zxscg\",\"cmxbl5kuv000404l0wcp2jinc\",\"cmw7cauyz000004lcno23jnzq\",\"cmnu0z98b0002j8lusuqw31tl\"]",
+        "teamBIds": "[\"cmnu1v624000zj8lukqx31sre\",\"cmxbl5v9p000604l0tijv8oui\",\"cmwqpevih000304l5189xaxky\",\"cmnu1rkgb000rj8luuk6qrj3n\",\"cmnu1lvix000gj8luj6cqgz3k\",\"cmnu1tanp000vj8luc0npjafx\",\"cmqwhffbp000404laeewp7x57\",\"cmnu1o6yu000kj8lum5fqj3dh\",\"cmnulo3by000004l2bd5qy3b3\",\"cmnu1qa4c000oj8lu9gfqb115\",\"cmpj9ct66000104jp0d342dwo\"]",
+        "notes": "",
+        "createdAt": "2026-12-19T17:38:23.119Z"
+      },
+      {
+        "id": "cmxupg945000104lci4sixxvo",
+        "name": "Match 19/12/2026",
+        "date": "2026-12-19T17:42:41.188Z",
+        "teamAName": "Green",
+        "teamBName": "Red",
+        "teamAIds": "[\"cmnu1phyj000nj8lunk52zmng\",\"cmnu1ns4r000jj8lutsm817bz\",\"cmnu1uv1l000yj8lukg6e80fm\",\"cmnu1qa4c000oj8lu9gfqb115\",\"cmnu1tanp000vj8luc0npjafx\",\"cmnu0ypg30001j8lufje07lob\",\"cmpj9ct66000104jp0d342dwo\",\"cmrf54a6c000004l7yx0zxscg\",\"cmxbl5kuv000404l0wcp2jinc\",\"cmw7cauyz000004lcno23jnzq\",\"cmnu0z98b0002j8lusuqw31tl\"]",
+        "teamBIds": "[\"cmnu1v624000zj8lukqx31sre\",\"cmxbl5v9p000604l0tijv8oui\",\"cmwqpevih000304l5189xaxky\",\"cmnu1rkgb000rj8luuk6qrj3n\",\"cmnu1lvix000gj8luj6cqgz3k\",\"cmxbl62uq000704l078jg5b07\",\"cmqwhffbp000404laeewp7x57\",\"cmnu1o6yu000kj8lum5fqj3dh\",\"cmnulo3by000004l2bd5qy3b3\",\"cmut9tiv4000004kxeqk8s1if\",\"cmnu1vw4m0011j8luusi62dcy\"]",
+        "notes": "",
+        "createdAt": "2026-12-19T17:42:41.189Z"
+      },
+      {
+        "id": "cmxupjadl000204lcne24w5jd",
+        "name": "Match 19/12/2026",
+        "date": "2026-12-19T17:45:02.793Z",
+        "teamAName": "Green",
+        "teamBName": "Red",
+        "teamAIds": "[\"cmnu1phyj000nj8lunk52zmng\",\"cmnu1ns4r000jj8lutsm817bz\",\"cmnu1uv1l000yj8lukg6e80fm\",\"cmnu1qa4c000oj8lu9gfqb115\",\"cmnu1tanp000vj8luc0npjafx\",\"cmnu0ypg30001j8lufje07lob\",\"cmpj9ct66000104jp0d342dwo\",\"cmqwhffbp000404laeewp7x57\",\"cmxbl5kuv000404l0wcp2jinc\",\"cmw7cauyz000004lcno23jnzq\",\"cmnu0z98b0002j8lusuqw31tl\"]",
+        "teamBIds": "[\"cmnu1v624000zj8lukqx31sre\",\"cmxbl5v9p000604l0tijv8oui\",\"cmwqpevih000304l5189xaxky\",\"cmnu1rkgb000rj8luuk6qrj3n\",\"cmnu1lvix000gj8luj6cqgz3k\",\"cmxbl62uq000704l078jg5b07\",\"cmrf54a6c000004l7yx0zxscg\",\"cmnu1o6yu000kj8lum5fqj3dh\",\"cmnulo3by000004l2bd5qy3b3\",\"cmut9tiv4000004kxeqk8s1if\",\"cmnu1vw4m0011j8luusi62dcy\"]",
+        "notes": "",
+        "createdAt": "2026-12-19T17:45:02.793Z"
       }
     ],
     "settings": [
